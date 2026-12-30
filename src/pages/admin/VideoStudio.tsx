@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { Suspense, lazy, useMemo, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Link } from 'react-router-dom';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -29,6 +29,12 @@ import { supabase } from '@/integrations/supabase/client';
 import { useAuth } from '@/hooks/useAuth';
 import { useUserRole } from '@/hooks/useUserRole';
 import { useToast } from '@/hooks/use-toast';
+import { VIDEO_LEARNING_LOOP_PREVIEW } from '@/config/video-learning-loop';
+
+// Off by default and never present in a production build.
+const VideoLearningLoopPanel = VIDEO_LEARNING_LOOP_PREVIEW
+  ? lazy(() => import('@/components/admin/VideoLearningLoopPanel'))
+  : null;
 
 const RVT_COURSE_ID = 'e6841a2f-4e92-47c3-9ed4-243ccc22338b';
 
@@ -392,6 +398,12 @@ const VideoStudio: React.FC = () => {
             )}
           </CardContent>
         </Card>
+
+        {VideoLearningLoopPanel && (
+          <Suspense fallback={null}>
+            <VideoLearningLoopPanel />
+          </Suspense>
+        )}
       </div>
 
       {/* Script editor */}
