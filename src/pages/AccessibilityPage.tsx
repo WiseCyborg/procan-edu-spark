@@ -2,10 +2,16 @@ import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Shield, Eye, Keyboard, Volume2, Accessibility, Mail, Phone } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function AccessibilityPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-4xl">
+      <Seo
+        title="Accessibility Statement | ProCann Edu"
+        description="How ProCann Edu works toward WCAG 2.1 AA, including supported assistive technologies, accessibility features, and how to contact us."
+        path="/accessibility"
+      />
       <div className="text-center mb-12">
         <Badge className="mb-4 text-lg px-4 py-2">
           <Accessibility className="h-5 w-5 me-2" />

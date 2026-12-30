@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
 import { Building2, Leaf, GraduationCap, Users, Download, BookOpen, LucideIcon } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 interface ResourceGuide {
   id: string;
@@ -44,6 +45,11 @@ const Resources: React.FC = () => {
 
   return (
     <main className="container mx-auto px-4 py-12 max-w-6xl">
+      <Seo
+        title="Maryland Cannabis Guides (PDF) | ProCann Edu"
+        description="Download PDF guides for Maryland dispensary owners and managers, growers and processors, employees and agents, and cannabis consumers."
+        path="/resources"
+      />
       <header className="mb-10 text-center">
         <h1 className="text-4xl font-bold tracking-tight mb-3">Resources &amp; Guides</h1>
         <p className="text-lg text-muted-foreground">

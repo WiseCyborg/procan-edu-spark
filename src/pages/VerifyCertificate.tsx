@@ -11,6 +11,7 @@ import { Alert, AlertDescription } from '@/components/ui/alert';
 import { supabase } from '@/integrations/supabase/client';
 import { useQuery } from '@tanstack/react-query';
 import { GHOST_COURSE_IDS_PG_LIST } from '@/lib/ghostCourses';
+import { Seo } from '@/components/Seo';
 
 interface VerificationResult {
   valid: boolean;
@@ -128,6 +129,11 @@ const VerifyCertificate = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Verify a Completion Record | ProCann Edu"
+        description="Confirm a ProCann Edu completion record by record number, or by first name and last initial, and see whether it is currently active."
+        path="/verify"
+      />
       {/* Header */}
       <div className="bg-gradient-to-br from-primary/10 via-background to-secondary/10 py-12">
         <div className="container mx-auto px-4 text-center">

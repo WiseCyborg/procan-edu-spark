@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { useQuery } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { Shield, Phone, Mail, Clock, Download, FileCheck, TrendingUp, Building2, Users, Award } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function StateOfficialsPage() {
   const { data: metrics } = useQuery({
@@ -40,6 +41,11 @@ export default function StateOfficialsPage() {
 
   return (
     <div className="container mx-auto px-4 py-16 max-w-6xl">
+      <Seo
+        title="Information for State Officials | ProCann Edu"
+        description="Compliance contact, training metrics, and documentation for Maryland state officials. Not operated by, endorsed by, or affiliated with the MCA."
+        path="/state-officials"
+      />
       {/* Hero Section */}
       <div className="text-center mb-12">
         <Badge className="mb-4 text-lg px-4 py-2">

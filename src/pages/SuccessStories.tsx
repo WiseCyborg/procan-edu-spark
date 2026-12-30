@@ -3,6 +3,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { CheckCircle, Shield, Clock, MapPin, ArrowRight, BookOpen, Award } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { BUSINESS_RULES } from '@/config/business-rules';
+import { Seo } from '@/components/Seo';
 
 const checkoutEnabled = BUSINESS_RULES.PUBLIC_SELF_SERVE_CHECKOUT_ENABLED;
 
@@ -54,6 +55,11 @@ export default function SuccessStories() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Maryland Cannabis Workforce Training | ProCann Edu"
+        description="Self-paced Maryland cannabis workforce education with publicly verifiable certificates. Does not satisfy the annual agent training duty."
+        path="/success-stories"
+      />
       {/* Hero Section */}
       <section className="relative py-20 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-background" />

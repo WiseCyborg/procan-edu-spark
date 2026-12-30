@@ -15,13 +15,13 @@ ProCann Edu provides publicly verifiable Maryland cannabis workforce education c
 - [For Employers](/employers): Dispensary-manager and training-coordinator overview.
 - [Apply (Dispensary)](/org/apply): Start a dispensary application.
 - [Verify a Certificate](/verify): Public certificate verification portal.
-- [Stoplight Standard](/stoplight-standard): How ProCann grades regulatory readiness.
+- [Stoplight Standard](/stoplight-standard) (sign-in required): How ProCann grades regulatory readiness.
 - [Why ProCann](/why-procann): Comparison against other training options.
 - [Success Stories](/success-stories): Case studies from Maryland dispensaries.
 - [Regulatory Explorer](/regulatory-explorer): Searchable Maryland COMAR cannabis regulations.
 - [Impact](/impact): Aggregate platform impact metrics.
 - [ROI Calculator](/roi-calculator-public): Estimate compliance-training ROI for a dispensary.
-- [Live Sessions](/live): Schedule of upcoming live training and Q&A sessions.
+- [Live Sessions](/live) (sign-in required): Schedule of upcoming live training and Q&A sessions.
 - [About the Team](/about/team): The people behind ProCann Edu.
 - [State Officials](/state-officials): Resources for Maryland regulators and policy stakeholders.
 - [Accessibility](/accessibility): Accessibility statement and accommodations.

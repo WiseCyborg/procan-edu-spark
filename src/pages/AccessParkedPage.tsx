@@ -2,12 +2,18 @@ import { useNavigate } from 'react-router-dom';
 import { Building2, KeyRound, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Seo } from '@/components/Seo';
 
 const AccessParkedPage = () => {
   const navigate = useNavigate();
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/5 to-secondary/5 p-4">
+      <Seo
+        title="Request Access for Your Organization | ProCann Edu"
+        description="Public checkout is not open right now. Register with your organization’s join code, or email ProCann Edu for help getting set up."
+        path="/org/apply"
+      />
       <Card className="w-full max-w-2xl">
         <CardHeader className="text-center">
           <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">

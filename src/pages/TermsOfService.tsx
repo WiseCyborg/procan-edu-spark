@@ -1,10 +1,16 @@
 import React from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { FileText } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function TermsOfService() {
   return (
     <div className="container mx-auto p-6 max-w-4xl">
+      <Seo
+        title="Terms of Service | ProCann Edu"
+        description="Terms for using ProCann Edu, covering eligibility, accounts, exams, completion records, payments, refunds, and user conduct."
+        path="/terms-of-service"
+      />
       <div className="flex items-center gap-3 mb-6">
         <FileText className="h-8 w-8 text-primary" />
         <div>

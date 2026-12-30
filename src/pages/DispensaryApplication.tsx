@@ -14,6 +14,7 @@ import { dispensaryApplicationSchema } from '@/lib/validation-schemas';
 import { sanitizeFormData } from '@/lib/sanitization';
 import { PhoneInput } from '@/components/ui/phone-input';
 import { invokePublicFunction } from '@/lib/publicEdgeFunctions';
+import { Seo } from '@/components/Seo';
 import type { z } from 'zod';
 
 type FormData = z.infer<typeof dispensaryApplicationSchema>;
@@ -191,6 +192,11 @@ const DispensaryApplication = () => {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/5 to-secondary/5 p-4">
+      <Seo
+        title="Dispensary Application | ProCann Edu"
+        description="Apply for your Maryland dispensary, processor, or grower to use ProCann Edu. A four-step form covers organization, license, and contact details."
+        path="/org/apply"
+      />
       <Card className="w-full max-w-3xl">
         <CardHeader>
           <CardTitle>{currentStep === 4 ? 'Dispensary Application — Final Step' : `Dispensary Application - Step ${currentStep}/4`}</CardTitle>

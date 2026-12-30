@@ -2,10 +2,16 @@ import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Award, GraduationCap, Briefcase, Users } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function AboutTeamPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-6xl">
+      <Seo
+        title="Meet the Team | ProCann Edu"
+        description="Meet the Maryland cannabis educators and subject matter experts in compliance, pharmacy, security, and inventory behind ProCann Edu."
+        path="/about/team"
+      />
       {/* Hero Section */}
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold mb-4">

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { useQuery } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { Users, Building2, Award, TrendingUp, MapPin, Clock, Download } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function ImpactDashboardPage() {
   const { data: metrics, isLoading } = useQuery({
@@ -47,6 +48,11 @@ export default function ImpactDashboardPage() {
 
   return (
     <div className="container mx-auto px-4 py-16 max-w-6xl">
+      <Seo
+        title="Our Impact Across Maryland | ProCann Edu"
+        description="See ProCann Edu platform metrics for Maryland: certificates issued, partner dispensaries, average course completion, and training hours."
+        path="/impact"
+      />
       {/* Header */}
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold mb-4">

@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Brain, Shield, Zap, TrendingUp, MapPin, DollarSign, Check, X } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { BUSINESS_RULES } from "@/config/business-rules";
+import { Seo } from "@/components/Seo";
 
 export default function CompetitorComparison() {
   const navigate = useNavigate();
@@ -36,6 +37,11 @@ export default function CompetitorComparison() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-accent/10 py-16 px-4">
+      <Seo
+        title="Maryland Training Feature Comparison | ProCann Edu"
+        description="Compare ProCann Edu’s Maryland-specific cannabis training features with typical industry options. We are not on the MCA approved RVT list."
+        path="/why-procann"
+      />
       <div className="container mx-auto max-w-6xl">
         {/* Hero Section */}
         <div className="text-center mb-12">

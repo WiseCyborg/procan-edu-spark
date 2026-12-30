@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { useNavigate } from 'react-router-dom';
 import { Building2, Shield, Search, Upload, Code, HelpCircle, Mail, Download } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { Seo } from '@/components/Seo';
 
 export default function EmployersPage() {
   const navigate = useNavigate();
@@ -19,6 +20,11 @@ export default function EmployersPage() {
 
   return (
     <div className="container mx-auto px-4 py-16 max-w-6xl">
+      <Seo
+        title="Verify Employee Completion Records | ProCann Edu"
+        description="Check the status, issue date, and expiry date of a ProCann Edu completion record held by your staff, and get answers to common employer questions."
+        path="/employers"
+      />
       {/* Hero */}
       <div className="text-center mb-12">
         <Badge className="mb-4 text-lg px-4 py-2">

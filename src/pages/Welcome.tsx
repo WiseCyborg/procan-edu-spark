@@ -10,6 +10,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { useNavigate } from 'react-router-dom';
 import { CheckCircle, BookOpen, Award, Lock } from 'lucide-react';
 import { RVT_TRAINING_MODULE_COUNT } from '@/constants/tracks';
+import { Seo } from '@/components/Seo';
 
 const Welcome = () => {
   const { user } = useAuth();
@@ -73,6 +74,11 @@ const Welcome = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 to-blue-50">
+      <Seo
+        title="Welcome and Onboarding Checklist | ProCann Edu"
+        description="New to ProCann Edu? Follow the onboarding checklist to complete your profile and start Maryland cannabis workforce education."
+        path="/welcome"
+      />
       <div className="container mx-auto px-4 py-12">
         <div className="max-w-4xl mx-auto">
           <Card className="mb-8">

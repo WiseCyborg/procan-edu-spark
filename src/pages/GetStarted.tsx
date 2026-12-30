@@ -6,12 +6,18 @@ import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import { Building2, UserCog, GraduationCap, ArrowRight, Shield, FileText, Users, BookOpen, Award, Lock, Globe } from 'lucide-react';
 import { COMARBanner } from '@/components/layout/COMARBanner';
+import { Seo } from '@/components/Seo';
 
 const GetStarted = () => {
   const navigate = useNavigate();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-primary/5 to-secondary/5 py-12 px-4">
+      <Seo
+        title="Get Started: Choose a Training Path | ProCann Edu"
+        description="Choose your ProCann Edu path: workforce training with a join code, the manager track, or free public learning. Organizations can request access."
+        path="/get-started"
+      />
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-8">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">

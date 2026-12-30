@@ -9,6 +9,7 @@ import { useNavigate } from "react-router-dom";
 import { BUSINESS_RULES } from "@/config/business-rules";
 import { Badge } from "@/components/ui/badge";
 import { ROIIntelligenceAgent } from "@/components/roi/ROIIntelligenceAgent";
+import { Seo } from "@/components/Seo";
 
 type RetakeFrequency = 'never' | 'rare' | 'occasional' | 'frequent';
 
@@ -63,6 +64,11 @@ export default function ROICalculatorPublic() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-background via-accent/5 to-background py-16 px-4">
+      <Seo
+        title="Dispensary Training ROI Calculator | ProCann Edu"
+        description="Estimate training savings for your Maryland dispensary from team size, pass rate, wages, and retakes. Results are illustrative estimates only."
+        path="/roi-calculator-public"
+      />
       <div className="container mx-auto max-w-5xl">
         {/* Hero Section */}
         <div className="text-center mb-12">

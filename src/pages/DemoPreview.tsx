@@ -6,6 +6,7 @@ import { Loader2, ArrowRight, GraduationCap } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
 import { markdownToHtml } from '@/utils/markdown-to-html';
 import { sanitizeHtml } from '@/utils/sanitize-html';
+import { Seo } from '@/components/Seo';
 
 const RVT_COURSE_ID = 'e6841a2f-4e92-47c3-9ed4-243ccc22338b';
 
@@ -23,15 +24,6 @@ const DemoPreview = () => {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    document.title = 'Preview the Maryland Cannabis Compliance Course | ProCann Edu';
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta) {
-      meta.setAttribute(
-        'content',
-        'Preview Module 0 of the Maryland cannabis workforce education course — no signup required.'
-      );
-    }
-
     (async () => {
       const { data, error } = await supabase
         .from('course_modules')
@@ -56,6 +48,11 @@ const DemoPreview = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Maryland Compliance Course Preview | ProCann Edu"
+        description="Preview page for the Maryland Cannabis Compliance Course, with next steps to apply for dispensary access or learn about the training paths."
+        path="/demo"
+      />
       {/* Top preview banner */}
       <div className="bg-primary text-primary-foreground">
         <div className="container mx-auto px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm md:text-base">

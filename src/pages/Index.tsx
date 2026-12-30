@@ -58,7 +58,7 @@ const Index = () => {
   });
   return <div className="min-h-screen">
       <Seo
-        title="ProCann Edu — Maryland Cannabis Compliance Education"
+        title="Maryland Cannabis Compliance Education | ProCann Edu"
         description="Maryland cannabis workforce education for dispensary staff. Independent provider. Self-paced. Publicly verifiable completion records."
         path="/"
         jsonLd={[

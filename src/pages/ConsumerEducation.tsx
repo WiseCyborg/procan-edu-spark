@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Loader2 } from 'lucide-react';
 import { GHOST_COURSE_IDS_PG_LIST } from '@/lib/ghostCourses';
 import AskBudPanel from '@/components/consumer/AskBudPanel';
+import { Seo } from '@/components/Seo';
 
 
 interface ConsumerCourse {
@@ -49,6 +50,11 @@ const ConsumerEducation = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Free Maryland Cannabis Education | ProCann Edu"
+        description="Free, self-paced cannabis courses for Maryland residents. Learn how dispensaries work and earn a completion badge. No account required."
+        path="/consumer-education"
+      />
       {/* Disclaimer Banner */}
       <div className="bg-amber-50 dark:bg-amber-950/30 border-b border-amber-200 dark:border-amber-800 py-2 px-4">
         <p className="text-center text-xs text-amber-800 dark:text-amber-300">

@@ -1,10 +1,16 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Shield } from 'lucide-react';
+import { Seo } from '@/components/Seo';
 
 export default function PrivacyPolicy() {
   return (
     <div className="container mx-auto p-6 max-w-4xl">
+      <Seo
+        title="Privacy Policy | ProCann Edu"
+        description="How ProCann Edu collects, uses, shares, and protects personal information, including training records, cookies, and your privacy rights."
+        path="/privacy-policy"
+      />
       <div className="flex items-center gap-3 mb-6">
         <Shield className="h-8 w-8 text-primary" />
         <div>
